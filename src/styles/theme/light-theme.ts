@@ -1,21 +1,11 @@
-import { colors, typography } from "@/styles";
-
 export const lightTheme = {
-    colors: {
-        brand: colors.blue[500],
-
-        background: colors.slate[50],
-
-        surface: "#FFFFFF",
-
-        textPrimary: colors.slate[900],
-
-        success: colors.green[500],
-
-        warning: colors.amber[500],
-
-        danger: colors.red[500],
-    },
-
-    typography,
-} as const;
+  colors: {
+    brand: "#2563EB",
+    background: "#F8FAFC",
+    surface: "#FFFFFF",
+    textPrimary: "#0F172A",
+    success: "#22C55E",
+    warning: "#F59E0B",
+    danger: "#EF4444",
+  },
+};
