@@ -3,7 +3,7 @@ import { Loader2 } from "lucide-react";
 
 import { cn } from "@/shared/lib/cn";
 
-import type { ButtonProps } from "./button.types.ts";
+import type { ButtonProps } from "@/components";
 import { buttonVariants } from "./buttons.styles.ts";
 
 export const Button = forwardRef<
