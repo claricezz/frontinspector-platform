@@ -7,5 +7,6 @@ export const lightTheme = {
     success: "#22C55E",
     warning: "#F59E0B",
     danger: "#EF4444",
+
   },
 };

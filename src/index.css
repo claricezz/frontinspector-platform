@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #4000ff;
+  --color-brand: #2b62ef;
     --color-brand-hover: #3a00e6;
 --color-foreground: #1e085e;
   --color-secondary: #e1edff;
@@ -40,10 +40,20 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+    --primary: oklch(0.55 0.22 264);
+    --primary-foreground: oklch(1 0 0);
 
-  @media (max-width: 1024px) {
+    --gradient-hero: radial-gradient(ellipse 80% 60% at 50% 0%, color-mix(in oklab, var(--primary) 30%, transparent) 0%, transparent 60%);
+
+
+
+    @media (max-width: 1024px) {
     font-size: 16px;
   }
+}
+
+.dark{
+
 }
 
 @media (prefers-color-scheme: dark) {

@@ -1,16 +1,30 @@
 import { navigationItems } from "@/constants/navigation";
 import { Button } from "@/components/ui/button";
+import {Link} from "@components/ui/link";
+import {Search} from "lucide-react";
+import {ThemeToggle} from "@components/ThemeToggle.tsx";
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur-md">
+      <header className="relative z-10  flex  items-center justify-between px-6 py-6">
       <div className="w-full  flex h-16 items-center justify-between px-6">
-        <a
-          href="/"
-          className="text-xl font-bold text-slate-900"
-        >
-          FrontInspector
-        </a>
+          <div className="flex">
+               <span className="grid h-9 w-9 place-items-center rounded-full bg-brand text-white shadow-glow mr-2">
+            <Search className="h-5 w-5" aria-hidden />
+          </span>
+              <Link
+                  href="/"
+                  variant='secondary'        >
+                  FrontInspector
+              </Link>
+              <Link
+                  href="/"
+                  variant='primary'        >
+                  UX
+              </Link>
+
+          </div>
+
 
         <nav
           aria-label="Navegação principal"
@@ -19,23 +33,29 @@ export function Navbar() {
           <ul className="flex items-center gap-8">
             {navigationItems.map((item) => (
               <li key={item.href}>
-                <a
-                  href={item.href}
-                  className="text-sm font-medium text-foreground transition-colors hover:text-slate-900"
+                <Link
+                  to={item.href}
+                  variant={"secondary"}
+                  size={"sm"}
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
         </nav>
 
-        <div className="hidden md:flex items-center gap-3">
-          <Button
-            variant="primary"
+
+
+          <div className="hidden md:flex items-center gap-3">
+              <ThemeToggle />
+
+              <Link
+              to='/Entrar'
+              variant="primary"
           >
             Entrar
-          </Button>
+          </Link>
 
           <Button
             variant="secondary"

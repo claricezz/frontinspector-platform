@@ -1,0 +1,64 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    opacity 0.2s;
+}
+
+.sm {
+  font-size: 0.875rem;
+}
+
+.md {
+  font-size: 1rem;
+}
+
+.lg {
+  font-size: 1.125rem;
+}
+
+.primary {
+  color: var(--color-brand);
+
+  &:hover {
+    color: var(--color-brand-hover);
+}
+}
+
+.secondary {
+  color: var(--color-text);
+
+  &:hover {
+    color: var(--color-brand-hover);
+}
+}
+
+.ghost {
+  color: inherit;
+
+  &:hover {
+    opacity: 0.8;
+}
+}
+
+.underline {
+  color: var(--color-primary);
+  text-decoration: underline;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+}
+}
+
+.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
