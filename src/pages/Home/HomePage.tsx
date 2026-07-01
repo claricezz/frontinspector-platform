@@ -1,12 +1,14 @@
 import { Hero } from "@/features/landing/Hero/Hero";
-import { Navbar } from "@/components/ui/navigation/Navbar/Navbar";
+import {AppLayout} from "@components/layout/AppLayout.tsx";
 
 
 export function HomePage() {
   return (
     <>
-      <Navbar />
-      <Hero />
+        <AppLayout>
+            <Hero />
+        </AppLayout>
+
     </>
   );
 }

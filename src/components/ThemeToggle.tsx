@@ -21,7 +21,7 @@ export function ThemeToggle({ variant = "ghost", size = "icon" }: ThemeTogglePro
                 "inline-flex items-center justify-center rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                 size === "icon" ? "h-9 w-9" : size === "sm" ? "h-8 w-8" : "h-10 w-10",
                 variant === "ghost"
-                    ? "text-muted-foreground hover:bg-accent hover:text-foreground"
+                    ? "text-muted-foreground hover:text-brand cursor-pointer"
                     : variant === "outline"
                         ? "border border-border bg-card text-foreground hover:bg-accent"
                         : "bg-primary text-primary-foreground hover:bg-primary/90",
