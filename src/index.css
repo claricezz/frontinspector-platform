@@ -19,11 +19,9 @@
   --color-destructive-foreground: oklch(1 0 0);
   --color-card: oklch(1 0 0);
   --color-card-foreground: oklch(0.22 0.04 265);
-    --color-border: oklch(0.22 0.04 265 / 0.10);
-    --color-muted-foreground: oklch(0.50 0.03 265);
-    --color-muted: oklch(0.96 0.01 265);
-
-
+  --color-border: oklch(0.22 0.04 265 / 0.1);
+  --color-muted-foreground: oklch(0.5 0.03 265);
+  --color-muted: oklch(0.96 0.01 265);
 }
 
 :root {
@@ -38,6 +36,9 @@
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --grid-color: var(--color-muted-foreground) ;
+  --grid-size: 48px;
 
   --sans: system-ui, "Segoe UI", Roboto, sans-serif;
   --heading: system-ui, "Segoe UI", Roboto, sans-serif;
@@ -56,10 +57,22 @@
   --primary: oklch(0.55 0.22 264);
   --primary-foreground: oklch(1 0 0);
 
-    --gradient-hero: radial-gradient(ellipse 80% 60% at 50% 0%, color-mix(in oklab, var(--primary) 30%, transparent) 0%, transparent 60%);
-    --gradient-primary: linear-gradient(135deg, oklch(0.55 0.22 264), oklch(0.65 0.20 255));
-    --gradient-text: linear-gradient(135deg, oklch(1 0 0) 0%, oklch(0.72 0.10 264) 100%);
-    --grid-color: oklch(1 0 0 / 0.04);
+  --gradient-hero: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    color-mix(in oklab, var(--primary) 30%, transparent) 0%,
+    transparent 60%
+  );
+  --gradient-primary: linear-gradient(
+    135deg,
+    oklch(0.55 0.22 264),
+    oklch(0.65 0.2 255)
+  );
+  --gradient-text: linear-gradient(
+    135deg,
+    oklch(1 0 0) 0%,
+    oklch(0.72 0.1 264) 100%
+  );
+  --grid-color: oklch(1 0 0 / 0.04);
 
   /* Card */
   --shadow-card: 0 30px 60px -20px oklch(0 0 0 / 0.6);
@@ -70,17 +83,17 @@
 }
 
 .dark {
-    --color-background: #020617;
-    --color-surface: #0f172a;
-    --color-foreground: #f8fafc;
-    --color-card: #111827;
-    --color-card-foreground: #f8fafc;
-    --color-border: rgb(255 255 255 / 0.08);
-    --color-muted-foreground: #94a3b8;
-    --brand: oklch(0.7 0.18 264);
-    --muted: oklch(0.26 0.04 265);
-    --muted-foreground: oklch(0.75 0.02 265);
-
+  --color-background: #020617;
+  --color-surface: #0f172a;
+  --color-foreground: #f8fafc;
+  --color-card: #111827;
+  --color-card-foreground: #f8fafc;
+  --color-border: rgb(255 255 255 / 0.08);
+  --color-muted-foreground: #94a3b8;
+  --brand: oklch(0.7 0.18 264);
+  --muted: oklch(0.26 0.04 265);
+  --muted-foreground: oklch(0.75 0.02 265);
+  --grid-color: oklch(1 0 0 / 0.05);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -169,3 +182,25 @@ code {
   -webkit-text-fill-color: transparent;
   color: transparent;
 }
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+
+  background-size: var(--grid-size) var(--grid-size);
+
+  mask-image: radial-gradient(
+    ellipse 90% 70% at 50% 0%,
+    black 20%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 70% at 50% 0%,
+    black 20%,
+    transparent 100%
+  );
+}
+
+

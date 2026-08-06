@@ -1,7 +1,14 @@
 import { PageContainer } from "@components/layout/PageContainer.tsx";
 import { ArrowRight, Gauge, Search, Sparkles } from "lucide-react";
-import { Button } from "@/components";
+import {
+  Button,
+  Card,
+  CardContent,
+  CardFooter,
+  CardHeader,
+} from "@/components";
 import dashboardMockup from "@/assets/dashboard-mockup.jpg";
+import { FaBroom } from "react-icons/fa6";
 
 export function Hero() {
   return (
@@ -13,9 +20,11 @@ export function Hero() {
               id="hero-title"
               className="mt-6 text-left font-display text-7xl  font-bold leading-[1.05] tracking-tight text-foreground "
             >
-              <span className="block">Inspecione</span>
-              <span className="block">qualquer site.</span>
-              <span className="block text-gradient text-5xl">Receba um relatório</span>
+              <span className="block text-foreground">Inspecione</span>
+              <span className="block text-foreground">qualquer site.</span>
+              <span className="block text-gradient text-5xl">
+                Receba um relatório
+              </span>
               <span className="relative inline-block text-5xl">
                 <span className="text-brand text-5xl">UX completo</span>
                 <span
@@ -34,9 +43,14 @@ export function Hero() {
               className="mt-8 flex w-full max-w-xl flex-col gap-3 rounded-2xl border border-border bg-card/60 p-2 shadow-card backdrop-blur sm:flex-row sm:items-center sm:gap-2 sm:p-1.5"
               aria-label="Analisar site"
             >
-              <label htmlFor="hero-url" className="sr-only">URL do site</label>
+              <label htmlFor="hero-url" className="sr-only">
+                URL do site
+              </label>
               <div className="flex flex-1 items-center gap-2 px-3">
-                <Search className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+                <Search
+                  className="h-4 w-4 shrink-0 text-muted-foreground"
+                  aria-hidden
+                />
                 <input
                   id="hero-url"
                   type="url"
@@ -56,7 +70,6 @@ export function Hero() {
             </form>
           </div>
 
-
           <div className="relative w-500px h-[400px] ">
             <div
               aria-hidden
@@ -71,8 +84,8 @@ export function Hero() {
                   <span className="h-2.5 w-2.5 rounded-full bg-accent" />
 
                   <span className="ml-3 truncate rounded-md bg-muted px-2 py-0.5 text-xs text-muted-foreground">
-              app.frontinspector.ux/report
-            </span>
+                    app.frontinspector.ux/report
+                  </span>
                 </div>
 
                 <img
@@ -83,26 +96,49 @@ export function Hero() {
               </div>
 
               <div className="absolute -left-4 top-12 hidden rounded-xl border border-border bg-card/90 px-3 py-2 shadow-card backdrop-blur md:flex md:items-center md:gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-white">
-                <Gauge className="h-4 w-4" aria-hidden />
-              </span>
+                <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-white">
+                  <Gauge className="h-4 w-4" aria-hidden />
+                </span>
                 <div className="leading-tight">
-                  <div className="text-[10px] uppercase tracking-wider text-foreground">UX Score</div>
-                  <div className="text-sm font-bold text-foreground">87 / 100</div>
+                  <div className="text-[10px] uppercase tracking-wider text-foreground">
+                    UX Score
+                  </div>
+                  <div className="text-sm font-bold text-foreground">
+                    87 / 100
+                  </div>
                 </div>
               </div>
               <div className="absolute -right-4 bottom-10 hidden rounded-xl border border-border bg-card/90 px-3 py-2 shadow-card backdrop-blur md:flex md:items-center md:gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-accent-foreground">
-                <Sparkles className="h-4 w-4" aria-hidden />
-              </span>
+                <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-accent-foreground">
+                  <Sparkles className="h-4 w-4" aria-hidden />
+                </span>
                 <div className="leading-tight">
-                  <div className="text-[10px] uppercase tracking-wider text-muted-foreground">IA Insights</div>
-                  <div className="text-sm font-bold text-foreground">12 melhorias</div>
+                  <div className="text-[10px] uppercase tracking-wider text-muted-foreground">
+                    IA Insights
+                  </div>
+                  <div className="text-sm font-bold text-foreground">
+                    12 melhorias
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
+
+        <Card>
+          <CardHeader>
+            <FaBroom />
+
+            <h3 className="text-lg font-semibold">Análise de UX</h3>
+            <p className="text-sm text-muted-foreground">
+              Resultado da inspeção do site.
+            </p>
+          </CardHeader>
+
+          <CardContent></CardContent>
+
+          <CardFooter></CardFooter>
+        </Card>
       </PageContainer>
     </section>
   );

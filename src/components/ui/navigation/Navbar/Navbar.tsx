@@ -11,7 +11,7 @@ export function Navbar() {
           <span className="grid h-9 w-9 place-items-center rounded-full bg-brand text-white shadow-glow mr-2">
             <Search className="h-5 w-5" aria-hidden />
           </span>
-          <Link href="/" variant="secondary" className="font-bold">
+          <Link href="/" variant="secondary" className="font-bold color-brand">
             FrontInspector
           </Link>
           <Link href="/" variant="primary">

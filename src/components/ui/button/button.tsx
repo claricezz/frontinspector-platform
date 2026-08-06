@@ -1,7 +1,7 @@
 import { forwardRef } from "react";
 import { Loader2 } from "lucide-react";
 
-import { cn } from "@/shared/lib/cn";
+import { cn } from "@/shared/lib/utils/cn.ts";
 
 import type { ButtonProps } from "@/components";
 import { buttonVariants } from "./buttons.styles.ts";

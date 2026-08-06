@@ -35,10 +35,10 @@
 }
 
 .secondary {
-  color: var(--color-text);
+  color: var(--color-foreground);
 
   &:hover {
-    color: var(--color-brand-hover);
+    color: var(--color-secondary-hover);
 }
 }
 
