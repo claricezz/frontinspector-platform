@@ -4,17 +4,17 @@ import {
   Button,
   Card,
   CardContent,
-  CardFooter,
   CardHeader,
 } from "@/components";
 import dashboardMockup from "@/assets/dashboard-mockup.jpg";
-import { FaBroom } from "react-icons/fa6";
+import { FaChartGantt, FaWandMagicSparkles } from "react-icons/fa6";
+import { FaSearch } from "react-icons/fa";
 
 export function Hero() {
   return (
     <section className="relative overflow-hidden py-12">
       <PageContainer>
-        <div className="flex items-center justify-between ">
+        <div className="flex flex-col items-center justify-between lg:flex-row gap-3">
           <div className="pr-6 ">
             <h1
               id="hero-title"
@@ -70,13 +70,13 @@ export function Hero() {
             </form>
           </div>
 
-          <div className="relative w-500px h-[400px] ">
+          <div className="relative mx-auto w-full max-w-[500px]">
             <div
               aria-hidden
               className="absolute -inset-10 -z-10 rounded-[3rem] blur-3xl bg-card"
             />
 
-            <div className="mx-auto w-[500px]">
+            <div className="mx-auto lg:w-[500px] w-full">
               <div className="relative overflow-hidden rounded-2xl border border-border bg-card shadow-card">
                 <div className="flex items-center gap-1.5 border-b border-border bg-background/60 px-4 py-3">
                   <span className="h-2.5 w-2.5 rounded-full bg-destructive" />
@@ -125,20 +125,63 @@ export function Hero() {
           </div>
         </div>
 
-        <Card>
-          <CardHeader>
-            <FaBroom />
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <Card className="mt-8">
+            <CardHeader>
+              <div className="flex items-center gap-3">
+                <FaSearch height={64} className="text-foreground" />
+                <h3 className="text-lg font-semibold  text-foreground">
+                  Auditoria Completa
+                </h3>
+              </div>
+            </CardHeader>
 
-            <h3 className="text-lg font-semibold">Análise de UX</h3>
-            <p className="text-sm text-muted-foreground">
-              Resultado da inspeção do site.
-            </p>
-          </CardHeader>
+            <CardContent>
+              <p className="text-sm text-muted-foreground">
+                Analise UX, acessibilidade, SEO, performance e boas práticas em
+                uma única inspeção, sem precisar alternar entre várias
+                ferramentas.
+              </p>
+            </CardContent>
+          </Card>
 
-          <CardContent></CardContent>
+          <Card className="mt-8">
+            <CardHeader>
+              <div className="flex items-center gap-3">
+                <FaChartGantt height={64} className="text-foreground" />
+                <h3 className="text-lg font-semibold  text-foreground">
+                  Priorização Inteligente
+                </h3>
+              </div>
+            </CardHeader>
 
-          <CardFooter></CardFooter>
-        </Card>
+            <CardContent>
+              <p className="text-sm text-muted-foreground">
+                Descubra quais problemas merecem atenção primeiro, com base no
+                impacto para o usuário.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="mt-8">
+            <CardHeader>
+              <div className="flex items-center gap-3">
+                <FaWandMagicSparkles height={64} className="text-foreground" />
+                <h3 className="text-lg font-semibold  text-foreground">
+                  Recomendações com IA
+                </h3>
+              </div>
+            </CardHeader>
+
+            <CardContent>
+              {" "}
+              <p className="text-sm text-muted-foreground">
+                Receba sugestões objetivas para melhorar a experiência, corrigir
+                falhas e evoluir seu produto.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
       </PageContainer>
     </section>
   );
